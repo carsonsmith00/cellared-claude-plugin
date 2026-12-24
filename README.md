@@ -12,13 +12,24 @@ Manage or revoke access any time at https://cellared.ai/oauth/consent.
 
 ## What it can do
 
+Reads:
+
 - Search the bottles you own and their drinking windows
 - Explain why a bottle's window falls where it does
+- Estimate a drinking window for a wine you do not own, without saving anything
 - Read your saved tastings and, on eligible plans, Your Palate
-- Record an opened bottle with a rating and notes, correct it, or undo it
-- Add bottles and edit quantity or region
+- Show which Cellared account is connected and what you have allowed
 
-It does not buy or sell wine, scan labels, or import files.
+Changes to your Cellared account, made only with the permissions you grant:
+
+- **Add bottles:** add one bottle, or up to 24 at a time.
+- **Edit bottles:** change a bottle's quantity, region, tags or personal note. The new value replaces the old one.
+- **Delete bottles:** remove a bottle from your active cellar by setting its quantity to zero. Its history is kept. Deleting needs its own separate permission.
+- **Record drinks:** log an opened bottle, which lowers its quantity by one, or a Coravin pour, which does not.
+- **Undo a drink:** reverse that opening and put the bottle back in your cellar.
+- **Log and change tastings:** save a tasting for a wine you do not own, and change or clear the rating, timing or notes on a saved tasting.
+
+It does not send messages or email, publish or share anything, make payments, buy or sell wine, or change who can access your account.
 
 ## Privacy
 
