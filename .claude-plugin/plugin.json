@@ -1,7 +1,7 @@
 {
   "name": "cellared",
-  "version": "0.1.0",
-  "description": "Your Cellared wine collection in Claude: search bottles, check drinking windows, pick what to open, and log tastings.",
+  "version": "0.1.1",
+  "description": "Your Cellared wine collection in Claude: search bottles, check drinking windows, pick what to open, and log tastings. With your permission it can also add, edit and delete (remove) bottles and change tasting records in your Cellared account.",
   "author": {
     "name": "Cellared, LLC",
     "email": "support@cellared.ai",
